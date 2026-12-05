@@ -8,7 +8,18 @@ import pytest
 from datapost import cli
 from datapost.core import Feed, Item, collect, md_to_html, parse_feed, save
 from datapost.site import build_site
-from datapost.view import issue_label, pick_top, render, safe_href, version_of
+from datapost.view import (
+    clean_summary,
+    clean_title,
+    date_label,
+    group_releases,
+    issue_label,
+    pick_top,
+    render,
+    safe_href,
+    short_source,
+    version_of,
+)
 
 NOW = datetime(2026, 12, 5, 9, tzinfo=UTC)
 RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>x</title>
@@ -93,6 +104,32 @@ def test_build_site_writes_archive_and_valid_rss(tmp_path: Path):
     rss = ET.fromstring((out / "feed.xml").read_text())
     links = [i.findtext("link") for i in rss.iter("item")]
     assert links == ["https://x.test/dp/issues/2026-12-05.html", "https://x.test/dp/issues/2026-11-28.html"]
+    assert 'href="issues/2026-11-28.html">Previous issue' in idx
+    assert "Previous issue" not in (out / "issues" / "2026-11-28.html").read_text()
+
+
+def test_editorial_cleanup_helpers():
+    assert date_label("2026-12-03") == "Thu 3 Dec"
+    assert short_source("Daniel Beach (Confessions of a Data Guy)") == "Confessions of a Data Guy"
+    assert short_source("AWS") == "AWS"
+    assert clean_title("dbt Core dbt v1.12.8", "dbt Core") == "dbt Core v1.12.8"
+    assert clean_title("langgraph==1.2.25", "LangGraph") == "langgraph 1.2.25"
+    boiler = "Great read. The post Foo appeared first on Bar Blog."
+    assert clean_summary(boiler, "Foo") == "Great read."
+    assert clean_summary("Snowflake CLI 3.35", "Snowflake CLI 3.35") == ""
+
+
+def test_releases_group_and_top_skips_changelogs():
+    def rel(v: str, d: str) -> Item:
+        return Item(f"Airflow {v}", f"https://gh.com/{v}", "Apache Airflow", "release", d, "", ["airflow"])
+
+    post = Item("A post", "https://ex.com/p", "Blog", "voice", "2026-12-03", "Body", ["dbt"])
+    rows = group_releases([rel("3.2.0", "2026-12-04"), rel("3.1.9", "2026-12-01")])
+    assert len(rows) == 1 and rows[0][0].title == "Airflow 3.2.0" and len(rows[0][1]) == 1
+    out = render([rel("3.2.0", "2026-12-04"), rel("3.1.9", "2026-12-01"), post], [], "2026-12-05", 7)
+    top = out.split("Top stories", 1)[1].split("</section>", 1)[0]
+    assert "A post" in top and "Airflow 3.2.0" not in top
+    assert "also" in out and "v3.1.9" in out
 
 
 def test_cli_refuses_when_every_feed_fails(tmp_path: Path, monkeypatch):

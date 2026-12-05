@@ -4,14 +4,14 @@ from __future__ import annotations
 
 import html
 import json
-from datetime import UTC, datetime, time
+from datetime import UTC, date, datetime, time
 from email.utils import format_datetime
 from pathlib import Path
 
 import yaml
 
 from .core import Item, load
-from .view import footer, issue_label, masthead, page, pick_top, render, safe_href
+from .view import clean_title, footer, issue_label, masthead, page, pick_top, render, safe_href
 
 
 def read_config(root: Path) -> dict:
@@ -66,15 +66,21 @@ def archive(cfg: dict, all_issues: list[tuple[list[Item], list[str], str, int]])
     e = html.escape
     rows = []
     for items, _, day, days in all_issues:
-        heads = "".join(f"<li>{e(i.title)} <small>· {e(i.source)}</small></li>" for i in pick_top(items, 3))
-        rows.append(
-            f'<article class="card"><div class="src"><b>{e(issue_label(day, days))}</b></div>'
-            f'<h3><a class="t" href="issues/{e(day)}.html">{len(items)} picks</a></h3><ol class="tl">{heads}</ol></article>'
+        end = date.fromisoformat(day)
+        heads = " · ".join(
+            e(clean_title(i.title, i.source)) for i in pick_top([i for i in items if i.kind != "release"], 3)
         )
+        rows.append(
+            f'<li><div class="d"><b>Week {end.isocalendar().week}</b>{e(end.strftime("%-d %b %Y"))}</div>'
+            f'<div><h2><a class="t" href="issues/{e(day)}.html">{e(issue_label(day, days).split(" · ", 1)[1])}</a></h2>'
+            f"<p>{len(items)} links. {heads}</p></div></li>"
+        )
+    author, url = cfg.get("author", ""), cfg.get("author_url", "")
     body = (
-        masthead("Archive", "Every issue so far", cfg.get("author", ""), cfg.get("author_url", ""), cfg["title"])
-        + f'<div class="grid">{"".join(rows) or "<p>No issues yet.</p>"}</div>'
-        + footer((("Latest issue", "index.html"), ("RSS", "feed.xml")), keys=False)
+        masthead(("Archive", "London · weekly"), "Every issue so far, newest first", author, url, cfg["title"])
+        + '<p class="about">Each issue is a snapshot of one week. New issues also arrive by <a href="feed.xml">RSS</a>.</p>'
+        + f'<ol class="arch">{"".join(rows) or "<li>No issues yet.</li>"}</ol>'
+        + footer((("Latest issue", "index.html"), ("RSS", "feed.xml")), author, url, keys=False)
     )
     return page(
         f"{cfg['title']} · Archive", "Every issue of The Data Post", body, interactive=False, feed_url="feed.xml"
@@ -89,13 +95,14 @@ def build_site(root: Path, out: Path | None = None) -> Path:
     common = {"title": cfg["title"], "byline": cfg.get("author", ""), "author_url": cfg.get("author_url", "")}
     for n, (items, failures, day, days) in enumerate(all_issues):
         note = _note(root, day)
+        prev = (("Previous issue", f"{all_issues[n + 1][2]}.html"),) if n + 1 < len(all_issues) else ()
         sub = render(
             items,
             failures,
             day,
             days,
             note,
-            links=(("Latest issue", "../index.html"), ("Archive", "../archive.html"), ("RSS", "../feed.xml")),
+            links=(("Latest issue", "../index.html"), *prev, ("Archive", "../archive.html"), ("RSS", "../feed.xml")),
             feed_url="../feed.xml",
             **common,
         )
@@ -107,7 +114,7 @@ def build_site(root: Path, out: Path | None = None) -> Path:
                 day,
                 days,
                 note,
-                links=(("Archive", "archive.html"), ("RSS", "feed.xml")),
+                links=(*((t, f"issues/{u}") for t, u in prev), ("Archive", "archive.html"), ("RSS", "feed.xml")),
                 feed_url="feed.xml",
                 **common,
             )
