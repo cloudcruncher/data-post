@@ -1,0 +1,57 @@
+name: Publish The Data Post
+
+on:
+  schedule:
+    - cron: "30 6 * * 1" # Mondays 06:30 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["notes/**", "config.yaml", "src/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+      - name: Test
+        run: uv run --frozen pytest -q
+      - name: Fetch this week's issue
+        if: github.event_name != 'push'
+        run: uv run --frozen datapost build
+      - name: Rebuild site only
+        if: github.event_name == 'push'
+        run: uv run --frozen datapost render
+      - name: Archive the issue
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add issues/
+          if git diff --cached --quiet; then echo "nothing new"; else
+            git commit -m "Issue $(date -u +%F)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

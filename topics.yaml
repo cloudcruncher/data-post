@@ -1,0 +1,21 @@
+# How much each topic counts when ranking an item (items take their best three topics).
+snowflake: 3
+airflow: 3
+dbt: 3
+python: 3
+sql: 3
+spark: 2
+aws: 2
+postgres: 2
+agents: 2
+mcp: 2
+rag: 2
+evals: 2
+contracts: 2
+pipelines: 2
+lakehouse: 1.5
+modelling: 1.5
+ci/cd: 1
+streaming: 1
+terraform: 1
+career: 1
