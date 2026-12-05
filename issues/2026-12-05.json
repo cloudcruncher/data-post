@@ -436,16 +436,6 @@
    "score": 4.3
   },
   {
-   "title": "A Week In The Life Of A Data Engineer - Then Vs Now",
-   "link": "https://seattledataguy.substack.com/p/a-week-in-the-life-of-a-data-engineer",
-   "source": "Seattle Data Guy (Ben Rogojan)",
-   "kind": "voice",
-   "published": "2026-11-30",
-   "summary": "Let’s back up.",
-   "tags": [],
-   "score": 4.2
-  },
-  {
    "title": "Data Engineering Weekly #298",
    "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
    "source": "Data Engineering Weekly",
@@ -490,5 +480,10 @@
    "score": 1.2
   }
  ],
- "failures": []
+ "failures": [
+  "Seattle Data Guy (Ben Rogojan): HTTP 403",
+  "Joe Reis: HTTP 403",
+  "Chad Sanderson (Data Products): HTTP 403",
+  "Benn Stancil: HTTP 403"
+ ]
 }
