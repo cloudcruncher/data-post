@@ -1,0 +1,486 @@
+{
+ "date": "2026-12-07",
+ "days": 7,
+ "items": [
+  {
+   "title": "dbt Core v2.0.15",
+   "link": "https://github.com/dbt-labs/dbt/releases/tag/v2.0.15",
+   "source": "dbt Core",
+   "kind": "release",
+   "published": "2026-12-03",
+   "summary": "2.0.15 Released December 03, 2026 Features Allow empty or omitted artifact source account lists to include all accounts in the selected deployment. Fixes BigQuery: read dataset location with the BigQuery API instead of INFORMATION_SCHEMA.SCHEMATA, so it no longer counts against the INFORMATION_SCHEMA rate limit Retry…",
+   "tags": [
+    "dbt",
+    "snowflake",
+    "aws",
+    "python"
+   ],
+   "score": 10.8
+  },
+  {
+   "title": "Snowflake CLI v3.35.0",
+   "link": "https://github.com/snowflakedb/snowflake-cli/releases/tag/v3.35.0",
+   "source": "Snowflake CLI",
+   "kind": "release",
+   "published": "2026-12-03",
+   "summary": "v3.35.0 Backward incompatibility Deprecations New additions Added --overrides option to snow bundle execute. It takes a path to a YAML file that replaces the code bundle configuration file. snow app deploy --format JSON for a Snowflake App Runtime project reports the package version a build published and the version…",
+   "tags": [
+    "snowflake",
+    "dbt",
+    "sql",
+    "ci/cd"
+   ],
+   "score": 10.8
+  },
+  {
+   "title": "Polars is so Back! DuckDB beware. — Streaming & Spill-to-Disk",
+   "link": "https://www.confessionsofadataguy.com/polars-is-so-back-duckdb-beware-streaming-spill-to-disk/",
+   "source": "Daniel Beach (Confessions of a Data Guy)",
+   "kind": "voice",
+   "published": "2026-12-04",
+   "summary": "The post Polars is so Back! DuckDB beware. — Streaming & Spill-to-Disk appeared first on Confessions of a Data Guy.",
+   "tags": [
+    "python",
+    "streaming",
+    "lakehouse"
+   ],
+   "score": 9.9
+  },
+  {
+   "title": "dbt Core dbt v1.12.8",
+   "link": "https://github.com/dbt-labs/dbt/releases/tag/v1.12.8",
+   "source": "dbt Core",
+   "kind": "release",
+   "published": "2026-12-02",
+   "summary": "dbt-core 1.12.8 - December 02, 2026 Fixes Recognize Databricks merge_actions_explicit config in JSON schema validation (#16834) Recognize Databricks row_filter, persist_constraints, environment_key and environment_dependencies, BigQuery enable_change_history, Snowflake snapshot table_format and iceberg_version,…",
+   "tags": [
+    "dbt",
+    "snowflake",
+    "contracts"
+   ],
+   "score": 9.7
+  },
+  {
+   "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-01",
+   "summary": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can query data registered in the AWS Glue Data Catalog, including…",
+   "tags": [
+    "aws",
+    "python",
+    "sql",
+    "agents",
+    "pipelines",
+    "lakehouse"
+   ],
+   "score": 9.1
+  },
+  {
+   "title": "PostgreSQL IvorySQL 6.0 Released - Based on PostgreSQL 19.0 with new Oracle Compatibility Features and Real-time Query Analytics",
+   "link": "https://www.postgresql.org/about/news/ivorysql-60-released-based-on-postgresql-190-with-new-oracle-compatibility-features-and-real-time-query-analytics-3464/",
+   "source": "PostgreSQL",
+   "kind": "release",
+   "published": "2026-12-05",
+   "summary": "Dear Community, We are pleased to announce the release of IvorySQL 6.0, based on PostgreSQL 19.0. This major release expands Oracle compatibility, introduces real-time query analytics capabilities, broadens ecosystem component support, and adds automated CLA signing and verification. IvorySQL 6.0 is also now…",
+   "tags": [
+    "postgres",
+    "aws",
+    "sql",
+    "streaming",
+    "lakehouse"
+   ],
+   "score": 9.0
+  },
+  {
+   "title": "PostgreSQL pg-cve-mcp 2.0.1 Released",
+   "link": "https://www.postgresql.org/about/news/pg-cve-mcp-201-released-3459/",
+   "source": "PostgreSQL",
+   "kind": "release",
+   "published": "2026-12-04",
+   "summary": "We are pleased to announce the release of pg-cve-mcp 2.0.1, an MCP server that gives AI assistants direct access to curated PostgreSQL security intelligence — CVEs, yanked releases, known exploits and EOL-aware upgrade paths. pg-cve-mcp exposes the manually curated PG_CVE dataset as five agent-callable tools, so…",
+   "tags": [
+    "postgres",
+    "python",
+    "mcp",
+    "agents"
+   ],
+   "score": 8.9
+  },
+  {
+   "title": "Amazon Athena powered by DuckDB, now available in preview",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-01",
+   "summary": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spread a single query…",
+   "tags": [
+    "aws",
+    "sql",
+    "agents",
+    "streaming",
+    "lakehouse"
+   ],
+   "score": 8.1
+  },
+  {
+   "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-01",
+   "summary": "Amazon Redshift now offers the Redshift extension for DuckDB, an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, so you can join them with local Parquet and CSV files in the same statement. The extension works with Amazon Redshift…",
+   "tags": [
+    "aws",
+    "sql",
+    "agents",
+    "pipelines",
+    "lakehouse"
+   ],
+   "score": 8.1
+  },
+  {
+   "title": "AWS Context is now generally available",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-01",
+   "summary": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS Context connects to your data and knowledge where they already live, including AWS Glue Data…",
+   "tags": [
+    "aws",
+    "snowflake",
+    "mcp",
+    "agents",
+    "rag",
+    "evals",
+    "streaming"
+   ],
+   "score": 8.1
+  },
+  {
+   "title": "Claude Code v2.1.337",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+   "source": "Claude Code",
+   "kind": "release",
+   "published": "2026-12-04",
+   "summary": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown Added /plugin install in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away Added picture cards…",
+   "tags": [
+    "agents",
+    "aws",
+    "mcp",
+    "evals"
+   ],
+   "score": 7.9
+  },
+  {
+   "title": "Claude Code v2.1.336",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+   "source": "Claude Code",
+   "kind": "release",
+   "published": "2026-12-03",
+   "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry…",
+   "tags": [
+    "agents",
+    "aws",
+    "mcp"
+   ],
+   "score": 7.8
+  },
+  {
+   "title": "DuckDB Scales: The Beginning of a New Era in Distributed Computing?",
+   "link": "https://www.confessionsofadataguy.com/duckdb-scales-the-beginning-of-a-new-era-in-distributed-computing/",
+   "source": "Daniel Beach (Confessions of a Data Guy)",
+   "kind": "voice",
+   "published": "2026-12-02",
+   "summary": "Well, well, well … the Duck has entered the cluster. For years now I’ve been wondering what tool would eventually come along and give Apache Spark a run for its money, not that I have anything against Spark, having spent a good portion of my professional life writing and running Spark workloads, but surely we […] The…",
+   "tags": [
+    "spark",
+    "lakehouse"
+   ],
+   "score": 7.7
+  },
+  {
+   "title": "uv 0.13.11",
+   "link": "https://github.com/astral-sh/uv/releases/tag/0.13.11",
+   "source": "uv",
+   "kind": "release",
+   "published": "2026-12-01",
+   "summary": "Release Notes Released on 2026-12-01. Preview features Require preview features recorded in uv.lock to be enabled before using its resolution, including with --frozen (astral-sh/uv#23382) Allow uv check to select ty 1.x by default when no version is locked or requested (astral-sh/uv#23482) Accept PEP 825 wheel…",
+   "tags": [
+    "python",
+    "evals",
+    "ci/cd"
+   ],
+   "score": 7.6
+  },
+  {
+   "title": "OpenAI Agents SDK v0.26.1",
+   "link": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
+   "source": "OpenAI Agents SDK",
+   "kind": "release",
+   "published": "2026-11-30",
+   "summary": "0.26.1 (2026-11-30) Bug Fixes deps: update httpx2 requirement from >=2.16.0 to >=2.16.2 in /examples/realtime/twilio (#6196) (cd68216) deps: update httpx2 requirement from >=2.16.0 to >=2.16.2 in /examples/realtime/twilio_sip (#6198) (0d10b5d) deps: update httpx2 requirement in /examples/realtime/twilio (cd68216)…",
+   "tags": [
+    "agents",
+    "python",
+    "streaming"
+   ],
+   "score": 7.5
+  },
+  {
+   "title": "How to cost-effectively use warehouse AI functions in your dbt project",
+   "link": "https://docs.getdbt.com/blog/ai-function-guardrails",
+   "source": "dbt developer blog",
+   "kind": "platform",
+   "published": "2026-12-04",
+   "summary": "AI functions in SQL are easy to write and equally easy to overspend on. Here are four strategies to keep the bill under control.",
+   "tags": [
+    "dbt",
+    "sql"
+   ],
+   "score": 7.4
+  },
+  {
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-04",
+   "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun…",
+   "tags": [
+    "python",
+    "agents"
+   ],
+   "score": 7.4
+  },
+  {
+   "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-02",
+   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS Ops Agent uses automated reasoning to…",
+   "tags": [
+    "aws",
+    "agents",
+    "rag"
+   ],
+   "score": 7.2
+  },
+  {
+   "title": "Building a Streaming CDP Pipeline with RudderStack (UI + CLI)",
+   "link": "https://www.confessionsofadataguy.com/building-a-streaming-cdp-pipeline-with-rudderstack-ui-cli/",
+   "source": "Daniel Beach (Confessions of a Data Guy)",
+   "kind": "voice",
+   "published": "2026-12-02",
+   "summary": "The post Building a Streaming CDP Pipeline with RudderStack (UI + CLI) appeared first on Confessions of a Data Guy.",
+   "tags": [
+    "streaming",
+    "pipelines"
+   ],
+   "score": 7.2
+  },
+  {
+   "title": "ty 1.0",
+   "link": "https://simonwillison.net/2026/Dec/1/ty/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-01",
+   "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73%…",
+   "tags": [
+    "python",
+    "agents"
+   ],
+   "score": 7.1
+  },
+  {
+   "title": "Even Faster Ducks: DuckDB 2.0 on MotherDuck",
+   "link": "https://motherduck.com/blog/even-faster-ducks-duckdb-2-0-on-motherduck",
+   "source": "MotherDuck",
+   "kind": "platform",
+   "published": "2026-12-03",
+   "summary": "DuckDB 2.0 brings 30% or more speed improvements to data pipelines, 300% to DuckLake data lakehouse reads, and 30% to agentic analytics. See how Async I/O speeds up common query patterns with no changes needed. Free speed!",
+   "tags": [
+    "lakehouse",
+    "agents",
+    "pipelines"
+   ],
+   "score": 6.8
+  },
+  {
+   "title": "What Is a Lakebase | Serverless Postgres? (And Why You Need One)",
+   "link": "https://www.confessionsofadataguy.com/what-is-a-lakebase-serverless-postgres-and-why-you-need-one/",
+   "source": "Daniel Beach (Confessions of a Data Guy)",
+   "kind": "voice",
+   "published": "2026-11-30",
+   "summary": "The post What Is a Lakebase | Serverless Postgres? (And Why You Need One) appeared first on Confessions of a Data Guy.",
+   "tags": [
+    "postgres"
+   ],
+   "score": 6.0
+  },
+  {
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "link": "https://latent.space/p/canva/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-11-30",
+   "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+   "tags": [
+    "mcp",
+    "evals"
+   ],
+   "score": 6.0
+  },
+  {
+   "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+   "link": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-04",
+   "summary": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
+   "tags": [
+    "postgres",
+    "agents"
+   ],
+   "score": 5.4
+  },
+  {
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-04",
+   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful. Also features data from the 2019…",
+   "tags": [
+    "python"
+   ],
+   "score": 5.4
+  },
+  {
+   "title": "How to read Unity Catalog Iceberg tables on GCP",
+   "link": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-04",
+   "summary": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet...",
+   "tags": [
+    "aws",
+    "lakehouse"
+   ],
+   "score": 4.9
+  },
+  {
+   "title": "Data Engineering Weekly #299",
+   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
+   "source": "Data Engineering Weekly",
+   "kind": "voice",
+   "published": "2026-12-07",
+   "summary": "The Weekly Data Engineering Newsletter",
+   "tags": [],
+   "score": 4.7
+  },
+  {
+   "title": "LLM UI Smells & How to Avoid Them",
+   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-07",
+   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected…",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.7
+  },
+  {
+   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-06",
+   "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.6
+  },
+  {
+   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+   "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-05",
+   "summary": "December 4, 2026 — Is this loss?",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.5
+  },
+  {
+   "title": "Why One-Shotting Doesn't Work for Real Data Engineering ft. Joseph Machado",
+   "link": "https://motherduck.com/blog/why-one-shotting-doesnt-work-data-engineering-joseph-machado",
+   "source": "MotherDuck",
+   "kind": "platform",
+   "published": "2026-12-02",
+   "summary": "Joseph Machado, author of Start Data Engineering and ex-Netflix data engineer, on why one-shotting fails for real work, why data modeling beats dashboards, and why he still reads every line of AI-generated code.",
+   "tags": [
+    "lakehouse",
+    "modelling"
+   ],
+   "score": 4.2
+  },
+  {
+   "title": "Find the Golden Jaffle: Advent of dbt starts today",
+   "link": "https://docs.getdbt.com/blog/advent-of-dbt",
+   "source": "dbt developer blog",
+   "kind": "platform",
+   "published": "2026-12-01",
+   "summary": "Twelve weekday puzzles from December 1 to 16, on what's new in the dbt world, built on dbt v2. One growing dbt project on your laptop, and a very old recipe. Day 1 is open.",
+   "tags": [
+    "dbt"
+   ],
+   "score": 4.1
+  },
+  {
+   "title": "langgraph==1.2.25",
+   "link": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+   "source": "LangGraph",
+   "kind": "release",
+   "published": "2026-12-01",
+   "summary": "Changes since 1.2.24 release(langgraph): 1.2.25 (#9968) fix(langgraph): give add_messages writes and StateGraph input message ids before they are saved (#9772) fix(langgraph): stream tool events live with stream_mode=\"tools\" alone (#9779) fix(langgraph): add \"tools\" to the public StreamMode type (#9778)…",
+   "tags": [
+    "agents"
+   ],
+   "score": 3.6
+  },
+  {
+   "title": "Beyond the semantic model: composable metrics for AI agents",
+   "link": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-03",
+   "summary": "Traditional semantic models bring together the tables, relationships, and metrics...",
+   "tags": [
+    "agents"
+   ],
+   "score": 3.3
+  },
+  {
+   "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+   "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+   "source": "Netflix Tech Blog",
+   "kind": "platform",
+   "published": "2026-11-30",
+   "summary": "",
+   "tags": [],
+   "score": 1.0
+  }
+ ],
+ "failures": [
+  "Seattle Data Guy (Ben Rogojan): HTTP 403",
+  "Joe Reis: HTTP 403",
+  "Chad Sanderson (Data Products): HTTP 403",
+  "Benn Stancil: HTTP 403"
+ ]
+}
