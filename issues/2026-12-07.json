@@ -188,6 +188,20 @@
    "score": 7.8
   },
   {
+   "title": "Introducing the new Amazon Bedrock console",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-07",
+   "summary": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you can find the right…",
+   "tags": [
+    "aws",
+    "agents",
+    "evals"
+   ],
+   "score": 7.7
+  },
+  {
    "title": "DuckDB Scales: The Beginning of a New Era in Distributed Computing?",
    "link": "https://www.confessionsofadataguy.com/duckdb-scales-the-beginning-of-a-new-era-in-distributed-computing/",
    "source": "Daniel Beach (Confessions of a Data Guy)",
@@ -213,20 +227,6 @@
     "ci/cd"
    ],
    "score": 7.6
-  },
-  {
-   "title": "OpenAI Agents SDK v0.26.1",
-   "link": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
-   "source": "OpenAI Agents SDK",
-   "kind": "release",
-   "published": "2026-11-30",
-   "summary": "0.26.1 (2026-11-30) Bug Fixes deps: update httpx2 requirement from >=2.16.0 to >=2.16.2 in /examples/realtime/twilio (#6196) (cd68216) deps: update httpx2 requirement from >=2.16.0 to >=2.16.2 in /examples/realtime/twilio_sip (#6198) (0d10b5d) deps: update httpx2 requirement in /examples/realtime/twilio (cd68216)…",
-   "tags": [
-    "agents",
-    "python",
-    "streaming"
-   ],
-   "score": 7.5
   },
   {
    "title": "How to cost-effectively use warehouse AI functions in your dbt project",
@@ -255,16 +255,15 @@
    "score": 7.4
   },
   {
-   "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
-   "source": "AWS What's New",
-   "kind": "platform",
-   "published": "2026-12-02",
-   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS Ops Agent uses automated reasoning to…",
+   "title": "langgraph-cli==0.5.0",
+   "link": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+   "source": "LangGraph",
+   "kind": "release",
+   "published": "2026-12-07",
+   "summary": "Changes since cli==0.4.45 release(cli): 0.5.0 (#10027) chore(deps): bump the minor-and-patch group across 1 directory with 9 updates (#9988) chore(deps): bump filelock from 4.3.0 to 4.3.3 in /libs/cli (#10042) chore(deps): bump minimatch from 11.0.8 to 11.0.10 in /libs/cli/js-monorepo-example (#10041) chore(deps):…",
    "tags": [
-    "aws",
     "agents",
-    "rag"
+    "python"
    ],
    "score": 7.2
   },
@@ -309,29 +308,30 @@
    "score": 6.8
   },
   {
-   "title": "What Is a Lakebase | Serverless Postgres? (And Why You Need One)",
-   "link": "https://www.confessionsofadataguy.com/what-is-a-lakebase-serverless-postgres-and-why-you-need-one/",
-   "source": "Daniel Beach (Confessions of a Data Guy)",
-   "kind": "voice",
-   "published": "2026-11-30",
-   "summary": "The post What Is a Lakebase | Serverless Postgres? (And Why You Need One) appeared first on Confessions of a Data Guy.",
+   "title": "OpenAI Agents SDK v0.26.2",
+   "link": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+   "source": "OpenAI Agents SDK",
+   "kind": "release",
+   "published": "2026-12-01",
+   "summary": "Special thanks Thanks to Luca Franco for disclosing the risk of running a previously rejected tool call after a change to the tool's approval default. Original report · Python fix 0.26.2 (2026-12-01) Bug Fixes clean the session window when a compaction wrapper's store applies the limit (81d25ba) deps: bump…",
    "tags": [
-    "postgres"
+    "agents",
+    "python"
    ],
-   "score": 6.0
+   "score": 6.6
   },
   {
-   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-   "link": "https://latent.space/p/canva/",
-   "source": "Latent Space",
-   "kind": "ai",
-   "published": "2026-11-30",
-   "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+   "title": "Reduce Amazon EMR and Amazon MWAA debugging time with custom agent skills",
+   "link": "https://aws.amazon.com/blogs/big-data/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-07",
+   "summary": "Learn how to build custom AWS DevOps Agent skills for Amazon EMR and Amazon MWAA. Encode your team's failure patterns as SKILL.md decision trees, deploy them to your Agent Space, and validate them with induced failures. At ZS Associates, a custom Amazon MWAA skill cut root cause analysis time from about 2 hours to…",
    "tags": [
-    "mcp",
-    "evals"
+    "aws",
+    "agents"
    ],
-   "score": 6.0
+   "score": 5.7
   },
   {
    "title": "How partners use Lakebase Postgres branching on Azure Databricks",
@@ -357,6 +357,19 @@
     "python"
    ],
    "score": 5.4
+  },
+  {
+   "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
+   "link": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-07",
+   "summary": "We’re excited to announce the Beta of Vector Optimization, which uses a vector index...",
+   "tags": [
+    "rag",
+    "lakehouse"
+   ],
+   "score": 5.2
   },
   {
    "title": "How to read Unity Catalog Iceberg tables on GCP",
@@ -418,6 +431,18 @@
    "score": 4.5
   },
   {
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-04",
+   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.4
+  },
+  {
    "title": "Why One-Shotting Doesn't Work for Real Data Engineering ft. Joseph Machado",
    "link": "https://motherduck.com/blog/why-one-shotting-doesnt-work-data-engineering-joseph-machado",
    "source": "MotherDuck",
@@ -443,38 +468,50 @@
    "score": 4.1
   },
   {
-   "title": "langgraph==1.2.25",
-   "link": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
-   "source": "LangGraph",
-   "kind": "release",
-   "published": "2026-12-01",
-   "summary": "Changes since 1.2.24 release(langgraph): 1.2.25 (#9968) fix(langgraph): give add_messages writes and StateGraph input message ids before they are saved (#9772) fix(langgraph): stream tool events live with stream_mode=\"tools\" alone (#9779) fix(langgraph): add \"tools\" to the public StreamMode type (#9778)…",
-   "tags": [
-    "agents"
-   ],
-   "score": 3.6
-  },
-  {
-   "title": "Beyond the semantic model: composable metrics for AI agents",
-   "link": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
-   "source": "Databricks blog",
+   "title": "Build cross-Region disaster recovery for private Amazon MQ for RabbitMQ",
+   "link": "https://aws.amazon.com/blogs/big-data/build-cross-region-disaster-recovery-for-private-amazon-mq-for-rabbitmq/",
+   "source": "AWS Big Data Blog",
    "kind": "platform",
-   "published": "2026-12-03",
-   "summary": "Traditional semantic models bring together the tables, relationships, and metrics...",
+   "published": "2026-12-07",
+   "summary": "Set up cross-Region disaster recovery for private Amazon MQ for RabbitMQ brokers without public endpoints. This post walks through an active-passive architecture that uses Amazon MQ Private Networking, VPC Lattice, and AWS RAM with RabbitMQ federation and a message TTL policy to replicate messages across Regions over…",
    "tags": [
-    "agents"
+    "aws"
    ],
-   "score": 3.3
+   "score": 3.7
   },
   {
-   "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-   "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+   "title": "Compare data sharing consumer configurations with Amazon Redshift Test Drive",
+   "link": "https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-07",
+   "summary": "With Amazon Redshift data sharing, you can isolate a workload onto its own consumer warehouse, but sizing that consumer is guesswork. The new datashare mode in NodeConfigCompare, part of Amazon Redshift Test Drive, replays your real workload against multiple provisioned and serverless configurations and reports…",
+   "tags": [
+    "aws"
+   ],
+   "score": 3.7
+  },
+  {
+   "title": "Amazon’s central data team lowers Redshift costs, improves SLAs with RG",
+   "link": "https://aws.amazon.com/blogs/big-data/amazons-central-data-team-lowers-redshift-costs-improves-slas-with-rg/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-07",
+   "summary": "The Amazon BDT-Content team moved 14 production Amazon Redshift clusters from RA3 to the new Graviton-based RG nodes. With 30% fewer nodes, most jobs ran about 33% faster, and the team cut Amazon Redshift costs by 30%, with no query or endpoint changes. Here are their results and the lessons for planning your own…",
+   "tags": [
+    "aws"
+   ],
+   "score": 3.7
+  },
+  {
+   "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+   "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
    "source": "Netflix Tech Blog",
    "kind": "platform",
-   "published": "2026-11-30",
+   "published": "2026-12-07",
    "summary": "",
    "tags": [],
-   "score": 1.0
+   "score": 1.7
   }
  ],
  "failures": [
