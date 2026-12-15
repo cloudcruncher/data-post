@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-15",
+ "days": 7,
+ "items": [
+  {
+   "title": "Why One-Shotting Doesn't Work for Real Data Engineering ft. Joseph Machado",
+   "link": "https://www.ssp.sh/blog/one-shotting-does-not-work-data-engineering/",
+   "source": "Simon Späti (ssp.sh)",
+   "kind": "voice",
+   "published": "2026-12-09",
+   "summary": "This is the latest episode of the series, and we talk about AI for BI, why manual reviews are still needed in data engineering, why sometimes pen and paper works best with AI, when to use spec-driven development, what few skills he uses, if semantics are back, if Elixir is a good programming language for agents, and…",
+   "tags": [
+    "spark",
+    "sql",
+    "agents",
+    "contracts",
+    "pipelines",
+    "career"
+   ],
+   "score": 11.1
+  },
+  {
+   "title": "Snowflake CLI v3.36.0",
+   "link": "https://github.com/snowflakedb/snowflake-cli/releases/tag/v3.36.0",
+   "source": "Snowflake CLI",
+   "kind": "release",
+   "published": "2026-12-10",
+   "summary": "v3.36.0 Backward incompatibility Deprecations Configuring a Snowflake App Runtime project with snowflake.yml, alone or with an app.yml that does not set version: 2, is deprecated and will stop being supported in an upcoming version. snow app commands on such a project now print a warning to stderr that links to the…",
+   "tags": [
+    "snowflake",
+    "dbt",
+    "postgres"
+   ],
+   "score": 9.7
+  },
+  {
+   "title": "langgraph==1.3.2",
+   "link": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.2",
+   "source": "LangGraph",
+   "kind": "release",
+   "published": "2026-12-10",
+   "summary": "Changes since 1.3.1 fix(langgraph): bump TranscriptChannel's version on unchanged writes (#10106) fix(langgraph): require langgraph-sdk 0.4.16 or newer (#10107) release(checkpoint-sqlite): 3.2.0 (#10104) release(checkpoint-postgres): 3.3.0 (#10105) feat(langgraph): wire TranscriptChannel into Pregel (#10097)…",
+   "tags": [
+    "agents",
+    "postgres",
+    "python"
+   ],
+   "score": 8.7
+  },
+  {
+   "title": "Transform data lakes in place with Amazon Redshift and Apache Iceberg v3",
+   "link": "https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-10",
+   "summary": "Amazon Redshift now supports Apache Iceberg v3, so you can evolve, track, and update open data lake tables in place with SQL. This post walks through default column values, row lineage, and deletion vectors, and shows how to read the same tables from engines such as Apache Spark on Amazon EMR.",
+   "tags": [
+    "aws",
+    "spark",
+    "sql",
+    "lakehouse"
+   ],
+   "score": 8.2
+  },
+  {
+   "title": "PostgreSQL Postgres 19 support added to pglifecycle, pgfmt, libpgfmt, libpgdump, postgres-lsp, and tree-sitter-postgres",
+   "link": "https://www.postgresql.org/about/news/postgres-19-support-added-to-pglifecycle-pgfmt-libpgfmt-libpgdump-postgres-lsp-and-tree-sitter-postgres-3469/",
+   "source": "PostgreSQL",
+   "kind": "release",
+   "published": "2026-12-14",
+   "summary": "I am pleased to announce updates to six of my PostgreSQL related projects. These include the first stable release of the pglifecycle Rust rewrite, streaming archive support in libpgdump, and improvements to SQL parsing, formatting, and editor integration. pglifecycle 2.1.0 pglifecycle manages PostgreSQL schemas as…",
+   "tags": [
+    "postgres",
+    "sql",
+    "streaming"
+   ],
+   "score": 8.1
+  },
+  {
+   "title": "Claude Code v2.1.347",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+   "source": "Claude Code",
+   "kind": "release",
+   "published": "2026-12-14",
+   "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o…",
+   "tags": [
+    "agents",
+    "aws",
+    "mcp",
+    "evals"
+   ],
+   "score": 8.1
+  },
+  {
+   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+   "link": "https://eugeneyan.com/speaking/neurips-2026",
+   "source": "Eugene Yan",
+   "kind": "ai",
+   "published": "2026-12-12",
+   "summary": "The nuance behind an aggregated eval score, and where evals go next.",
+   "tags": [
+    "aws",
+    "evals",
+    "lakehouse"
+   ],
+   "score": 7.9
+  },
+  {
+   "title": "Claude Code v2.1.346",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+   "source": "Claude Code",
+   "kind": "release",
+   "published": "2026-12-11",
+   "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added…",
+   "tags": [
+    "agents",
+    "mcp",
+    "evals"
+   ],
+   "score": 7.8
+  },
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-13",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI…",
+   "tags": [
+    "python",
+    "agents"
+   ],
+   "score": 7.5
+  },
+  {
+   "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-10",
+   "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, point to your S3…",
+   "tags": [
+    "aws",
+    "rag",
+    "pipelines"
+   ],
+   "score": 7.2
+  },
+  {
+   "title": "PostgreSQL pgbreaker 0.1.0 released",
+   "link": "https://www.postgresql.org/about/news/pgbreaker-010-released-3488/",
+   "source": "PostgreSQL",
+   "kind": "release",
+   "published": "2026-12-14",
+   "summary": "pgbreaker 0.1.0, a lock-free C99 SQL circuit breaker and concurrency/QPS limiter for PostgreSQL 14-18, is now available under the PostgreSQL License. pgbreaker is a pure C99 + PGXS extension with zero external dependencies, providing fast-fail SQL circuit breaking, concurrency caps, and GCRA smooth QPS rate limiting…",
+   "tags": [
+    "postgres",
+    "sql"
+   ],
+   "score": 7.1
+  },
+  {
+   "title": "dbt lint is here: up to 100x faster linting in dbt v2",
+   "link": "https://docs.getdbt.com/blog/dbt-lint",
+   "source": "dbt developer blog",
+   "kind": "platform",
+   "published": "2026-12-09",
+   "summary": "dbt now has a built-in SQL linter that reads your existing .sqlfluff configuration and uses the same rule codes, so you don't have to rethink your conventions.",
+   "tags": [
+    "dbt",
+    "sql"
+   ],
+   "score": 7.1
+  },
+  {
+   "title": "How Spokeo built real-time Apache Spark observability on Amazon EMR on EC2",
+   "link": "https://aws.amazon.com/blogs/big-data/how-spokeo-built-real-time-apache-spark-observability-on-amazon-emr-on-ec2/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-08",
+   "summary": "Learn how Spokeo rebuilt real-time Apache Spark observability on Amazon EMR on EC2 after Ganglia was removed from newer releases, using Apache Spark's GraphiteSink, Telegraf, a self-hosted Prometheus server, and Amazon Managed Grafana to persist and visualize cluster, YARN, and application metrics.",
+   "tags": [
+    "aws",
+    "spark",
+    "evals",
+    "streaming"
+   ],
+   "score": 7.0
+  },
+  {
+   "title": "Time travel for Apache Iceberg tables in Amazon Redshift",
+   "link": "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-11",
+   "summary": "Amazon Redshift now supports querying historical data in Apache Iceberg tables with the AS OF TIMESTAMP clause. This post explains how Iceberg time travel works in Amazon Redshift and walks through use cases including week-over-week trend analysis, recovering from a bad write, syncing only changed rows, and auditing…",
+   "tags": [
+    "aws",
+    "agents",
+    "lakehouse"
+   ],
+   "score": 6.8
+  },
+  {
+   "title": "OpenAI Agents SDK v0.27.0",
+   "link": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+   "source": "OpenAI Agents SDK",
+   "kind": "release",
+   "published": "2026-12-09",
+   "summary": "0.27.0 (2026-12-09) Features realtime: include the call ID in tool start and end events (#6450) (383b222) tracing: let processors opt in to function tool call IDs (#6526) (82a5816) Bug Fixes ci: disable persisted checkout credentials in test jobs (#6328) (b5ee3d5) close sequential MCP connections in reverse order…",
+   "tags": [
+    "agents",
+    "mcp",
+    "ci/cd",
+    "streaming"
+   ],
+   "score": 6.6
+  },
+  {
+   "title": "The Death of the Dataframe",
+   "link": "https://www.confessionsofadataguy.com/the-death-of-the-dataframe/",
+   "source": "Daniel Beach (Confessions of a Data Guy)",
+   "kind": "voice",
+   "published": "2026-12-13",
+   "summary": "Well, it’s finally happened; what I greatly feared has come upon me. No, not the Agents coming to take away my life; that’s already started, and the rolling stone can’t be stopped. I’m talking about something that’s been near and dear to my heart for decades. Something I’ve crooned over as a mother bear over […] The…",
+   "tags": [
+    "agents"
+   ],
+   "score": 6.5
+  },
+  {
+   "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
+   "link": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
+   "source": "Data Engineering Weekly",
+   "kind": "voice",
+   "published": "2026-12-10",
+   "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
+   "tags": [
+    "agents"
+   ],
+   "score": 6.2
+  },
+  {
+   "title": "Apache Airflow 3.4.1",
+   "link": "https://github.com/apache/airflow/releases/tag/3.4.1",
+   "source": "Apache Airflow",
+   "kind": "release",
+   "published": "2026-12-14",
+   "summary": "We've just released Apache Airflow 3.4.1 🎉 📦 PyPI: https://pypi.org/project/apache-airflow/3.4.1/ 📚 Docs: https://airflow.apache.org/docs/apache-airflow/3.4.1/ 🛠 Release Notes: https://airflow.apache.org/docs/apache-airflow/3.4.1/release_notes.html 🐳 Docker Image: \"docker pull apache/airflow:3.4.1\" 🚏 Constraints:…",
+   "tags": [
+    "airflow",
+    "ci/cd"
+   ],
+   "score": 6.1
+  },
+  {
+   "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-09",
+   "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across…",
+   "tags": [
+    "aws",
+    "sql"
+   ],
+   "score": 6.1
+  },
+  {
+   "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-14",
+   "summary": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use more of the latest Claude models while keeping inference within the United Kingdom.…",
+   "tags": [
+    "aws",
+    "agents"
+   ],
+   "score": 5.6
+  },
+  {
+   "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-11",
+   "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete…",
+   "tags": [
+    "aws",
+    "agents"
+   ],
+   "score": 5.3
+  },
+  {
+   "title": "Performant, low-cost trillion-vector search on Amazon OpenSearch Service",
+   "link": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-11",
+   "summary": "Amazon OpenSearch Service now stores and searches trillion-scale vectors in a single domain, with p90 latency under 25 ms and recall above 90%. This post covers why large-scale vector data is costly, how cost-optimized vector storage keeps searches fast and accurate at lower cost, and what a one-trillion-vector…",
+   "tags": [
+    "aws",
+    "rag"
+   ],
+   "score": 5.3
+  },
+  {
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-11",
+   "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now.…",
+   "tags": [
+    "python"
+   ],
+   "score": 5.3
+  },
+  {
+   "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-10",
+   "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order confirmations, appointment reminders, newsletters, and other…",
+   "tags": [
+    "aws",
+    "agents"
+   ],
+   "score": 5.2
+  },
+  {
+   "title": "PSF Fundraiser campaign for 2026",
+   "link": "https://simonwillison.net/2026/Dec/10/donate/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-10",
+   "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there, make your own snake, and…",
+   "tags": [
+    "python"
+   ],
+   "score": 5.2
+  },
+  {
+   "title": "uv 0.13.15",
+   "link": "https://github.com/astral-sh/uv/releases/tag/0.13.15",
+   "source": "uv",
+   "kind": "release",
+   "published": "2026-12-12",
+   "summary": "Release Notes Released on 2026-12-12. Python Add CPython 3.14.11 and 3.15.3 (astral-sh/uv#23535) Update the latest managed CPython 3.11 through 3.16 builds to include pip 26.3.1 and use a single copy of OpenSSL on Linux and macOS (astral-sh/uv#23696) Support longer installation paths for managed CPython on macOS…",
+   "tags": [
+    "python"
+   ],
+   "score": 4.9
+  },
+  {
+   "title": "Apache Airflow task-sdk/1.4.1",
+   "link": "https://github.com/apache/airflow/releases/tag/task-sdk%2F1.4.1",
+   "source": "Apache Airflow",
+   "kind": "release",
+   "published": "2026-12-11",
+   "summary": "Airflow Task SDK 1.4.1",
+   "tags": [
+    "airflow"
+   ],
+   "score": 4.8
+  },
+  {
+   "title": "The guide to real-time data processing tools in 2027",
+   "link": "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-14",
+   "summary": "Most data teams already run analytics on Apache Spark™. The harder question comes...",
+   "tags": [
+    "spark",
+    "streaming"
+   ],
+   "score": 4.6
+  },
+  {
+   "title": "Data Engineering Weekly #300",
+   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
+   "source": "Data Engineering Weekly",
+   "kind": "voice",
+   "published": "2026-12-14",
+   "summary": "The Weekly Data Engineering Newsletter",
+   "tags": [],
+   "score": 4.6
+  },
+  {
+   "title": "Quoting Sarah Drasner",
+   "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-14",
+   "summary": "AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client…",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.6
+  },
+  {
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-12",
+   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.4
+  },
+  {
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "link": "https://latent.space/p/lovable/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-10",
+   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.2
+  },
+  {
+   "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
+   "link": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-14",
+   "summary": "Since launching Lakehouse//RT at Data + AI Summit 2026, over 1,000 organizations...",
+   "tags": [
+    "streaming",
+    "lakehouse"
+   ],
+   "score": 4.1
+  },
+  {
+   "title": "The Future of Software Engineering Is Uncertain | Sean Goedecke",
+   "link": "https://www.confessionsofadataguy.com/the-future-of-software-engineering-is-uncertain-sean-goedecke/",
+   "source": "Daniel Beach (Confessions of a Data Guy)",
+   "kind": "voice",
+   "published": "2026-12-09",
+   "summary": "The post The Future of Software Engineering Is Uncertain | Sean Goedecke appeared first on Confessions of a Data Guy.",
+   "tags": [],
+   "score": 4.1
+  },
+  {
+   "title": "AI Data Engineers will eat everybody's lunch in 2027",
+   "link": "https://blog.dataexpert.io/p/data-engineers-must-build-end-to",
+   "source": "Zach Wilson (DataExpert.io)",
+   "kind": "voice",
+   "published": "2026-12-08",
+   "summary": "Data engineers must learn AI systems in 2027. If you don't you will be left behind and wondering where your job went!",
+   "tags": [],
+   "score": 4.0
+  },
+  {
+   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "link": "https://latent.space/p/apify/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-08",
+   "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.0
+  },
+  {
+   "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
+   "link": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-11",
+   "summary": "Manufacturers have invested heavily in data platforms, AI, and governance to tackle...",
+   "tags": [
+    "pipelines"
+   ],
+   "score": 3.3
+  },
+  {
+   "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+   "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+   "source": "Netflix Tech Blog",
+   "kind": "platform",
+   "published": "2026-12-11",
+   "summary": "",
+   "tags": [
+    "agents"
+   ],
+   "score": 3.3
+  }
+ ],
+ "failures": [
+  "Seattle Data Guy (Ben Rogojan): HTTP 403",
+  "Joe Reis: HTTP 403",
+  "Chad Sanderson (Data Products): HTTP 403",
+  "Benn Stancil: HTTP 403"
+ ]
+}
