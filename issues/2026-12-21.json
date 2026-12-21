@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-21",
+ "days": 7,
+ "items": [
+  {
+   "title": "PostgreSQL Cygnet 1.3.0 released: a PostgreSQL-first ORM for Python",
+   "link": "https://www.postgresql.org/about/news/cygnet-130-released-a-postgresql-first-orm-for-python-3485/",
+   "source": "PostgreSQL",
+   "kind": "release",
+   "published": "2026-12-15",
+   "summary": "Cygnet 1.3.0 (\"First moult\") is out. Cygnet is a small async ORM for Python 3.12+ that is built for PostgreSQL and keeps the SQL in view. SQL keywords become uppercase method names (SELECT(db).FROM(T).WHERE(...)), models are plain dataclasses, and the database driver is your choice: reference adapters for psycopg 3…",
+   "tags": [
+    "postgres",
+    "python",
+    "sql",
+    "streaming"
+   ],
+   "score": 9.6
+  },
+  {
+   "title": "Claude Code v2.1.353",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "source": "Claude Code",
+   "kind": "release",
+   "published": "2026-12-18",
+   "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen…",
+   "tags": [
+    "agents",
+    "aws",
+    "python",
+    "mcp"
+   ],
+   "score": 8.9
+  },
+  {
+   "title": "langgraph-prebuilt==1.2.0",
+   "link": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
+   "source": "LangGraph",
+   "kind": "release",
+   "published": "2026-12-18",
+   "summary": "Changes since prebuilt==1.1.3 release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228) feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192) release(langgraph): 1.3.4 (#10208) release(checkpoint): 4.4.1 (#10207) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) chore(deps-dev):…",
+   "tags": [
+    "agents",
+    "postgres",
+    "python"
+   ],
+   "score": 8.9
+  },
+  {
+   "title": "OpenAI Agents SDK v0.28.0",
+   "link": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+   "source": "OpenAI Agents SDK",
+   "kind": "release",
+   "published": "2026-12-18",
+   "summary": "0.28.0 (2026-12-18) Features add an optional typed A2A client for Python agents (#6725) (80deee4) add optional speech synthesis limits to VoicePipeline (#6730) (68164e6) identify model and guardrail failures in streamed runs (#6727) (28d9e74) let integrations inspect and remove trace processors (#6688) (f997fdc) mcp:…",
+   "tags": [
+    "agents",
+    "python",
+    "mcp",
+    "ci/cd"
+   ],
+   "score": 8.9
+  },
+  {
+   "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-17",
+   "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceberg materialized…",
+   "tags": [
+    "aws",
+    "spark",
+    "sql",
+    "pipelines",
+    "lakehouse"
+   ],
+   "score": 8.3
+  },
+  {
+   "title": "Build a better search for your AI agent with DuckDB",
+   "link": "https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb",
+   "source": "MotherDuck",
+   "kind": "platform",
+   "published": "2026-12-16",
+   "summary": "Help your AI agent find the right SQL function with DuckDB and MotherDuck. Compare keyword search, embeddings, hybrid search and LLM reranking.",
+   "tags": [
+    "lakehouse",
+    "sql",
+    "agents",
+    "rag"
+   ],
+   "score": 8.2
+  },
+  {
+   "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
+   "link": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-15",
+   "summary": "See what an AI agent did and why, alongside your service logs and traces. The Amazon OpenSearch Service optimized engine stores OpenTelemetry spans in columnar form and answers analytics and text-search questions with PPL or SQL. This post queries agent traces on real demo traffic and shows how to set it up.",
+   "tags": [
+    "aws",
+    "sql",
+    "agents",
+    "evals"
+   ],
+   "score": 8.1
+  },
+  {
+   "title": "Claude Code v2.1.352",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "source": "Claude Code",
+   "kind": "release",
+   "published": "2026-12-17",
+   "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as…",
+   "tags": [
+    "agents",
+    "aws",
+    "mcp"
+   ],
+   "score": 7.8
+  },
+  {
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+   "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-15",
+   "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January. I've been looking for ways to add sandboxed code execution to Datasette Agent, to…",
+   "tags": [
+    "sql",
+    "agents"
+   ],
+   "score": 7.1
+  },
+  {
+   "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-14",
+   "summary": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to streaming tables for Apache Iceberg on Amazon…",
+   "tags": [
+    "aws",
+    "spark",
+    "streaming",
+    "pipelines",
+    "lakehouse"
+   ],
+   "score": 7.0
+  },
+  {
+   "title": "PostgreSQL pg_yaap v0.0.5 — independent vectorized OLAP engine as a PostgreSQL 18 extension",
+   "link": "https://www.postgresql.org/about/news/pg_yaap-v005-independent-vectorized-olap-engine-as-a-postgresql-18-extension-3495/",
+   "source": "PostgreSQL",
+   "kind": "release",
+   "published": "2026-12-18",
+   "summary": "Hi, I would like to announce pg_yaap v0.0.5, an Apache-2.0 licensed PostgreSQL extension that adds an independent query optimizer and a multi-process vectorized execution engine for analytical SELECT workloads, running directly on native PostgreSQL heap tables. Project: pg_yaap on GitHub Release: pg_yaap v0.0.5 Docs:…",
+   "tags": [
+    "postgres",
+    "ci/cd",
+    "pipelines"
+   ],
+   "score": 6.9
+  },
+  {
+   "title": "Unstructured data is your killer AI feature. Here's why it belongs in your DAG.",
+   "link": "https://www.getdbt.com/blog/unstructured-data-ai-dag",
+   "source": "dbt blog",
+   "kind": "platform",
+   "published": "2026-12-18",
+   "summary": "Call transcripts, tickets, and docs hold the context AI agents need most. Here's how to model unstructured data in dbt.",
+   "tags": [
+    "dbt",
+    "agents"
+   ],
+   "score": 6.4
+  },
+  {
+   "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
+   "link": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
+   "source": "Data Engineering Weekly",
+   "kind": "voice",
+   "published": "2026-12-18",
+   "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
+   "tags": [
+    "agents"
+   ],
+   "score": 6.4
+  },
+  {
+   "title": "ijson-pyodide 3.6.0.post1",
+   "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-18",
+   "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson;…",
+   "tags": [
+    "python",
+    "streaming"
+   ],
+   "score": 6.4
+  },
+  {
+   "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-17",
+   "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows…",
+   "tags": [
+    "aws",
+    "airflow"
+   ],
+   "score": 6.3
+  },
+  {
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "link": "https://hamel.dev/blog/posts/benchmarks/",
+   "source": "Hamel Husain",
+   "kind": "ai",
+   "published": "2026-12-17",
+   "summary": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: Click image to enlarge. The above…",
+   "tags": [
+    "evals",
+    "agents"
+   ],
+   "score": 6.3
+  },
+  {
+   "title": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-16",
+   "summary": "Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and end users. Amazon EMR is a managed big data service that accelerates analytics workloads using…",
+   "tags": [
+    "aws",
+    "spark",
+    "streaming"
+   ],
+   "score": 6.2
+  },
+  {
+   "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-15",
+   "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and AWS CloudTrail records which user made…",
+   "tags": [
+    "aws",
+    "sql"
+   ],
+   "score": 6.1
+  },
+  {
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "link": "https://latent.space/p/harbor/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-15",
+   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+   "tags": [
+    "agents",
+    "evals"
+   ],
+   "score": 6.1
+  },
+  {
+   "title": "uv 0.14.0",
+   "link": "https://github.com/astral-sh/uv/releases/tag/0.14.0",
+   "source": "uv",
+   "kind": "release",
+   "published": "2026-12-17",
+   "summary": "Release Notes Released on 2026-12-17. As uv matures, we're increasingly focused on making its behavior consistent and predictable. Since we released uv 0.13.0 in October, we've accumulated a number of changes that improve correctness, security, and reproducibility. With this release, we've also realized our…",
+   "tags": [
+    "python",
+    "ci/cd"
+   ],
+   "score": 5.8
+  },
+  {
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-17",
+   "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper. This is a really neat plugin! You…",
+   "tags": [
+    "sql"
+   ],
+   "score": 5.3
+  },
+  {
+   "title": "re2-pyodide v1.1.20261208",
+   "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-17",
+   "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost…",
+   "tags": [
+    "python"
+   ],
+   "score": 5.3
+  },
+  {
+   "title": "AI, Databricks, and the Future of Your Data Career | w VP of Data and AI",
+   "link": "https://www.confessionsofadataguy.com/ai-databricks-and-the-future-of-your-data-career-w-vp-of-data-and-ai/",
+   "source": "Daniel Beach (Confessions of a Data Guy)",
+   "kind": "voice",
+   "published": "2026-12-16",
+   "summary": "The post AI, Databricks, and the Future of Your Data Career | w VP of Data and AI appeared first on Confessions of a Data Guy.",
+   "tags": [
+    "career"
+   ],
+   "score": 5.2
+  },
+  {
+   "title": "TPC-H workloads run 3.4 times faster on Amazon EMR 8.2 than Apache Spark",
+   "link": "https://aws.amazon.com/blogs/big-data/tpc-h-workloads-run-3-4-times-faster-on-amazon-emr-8-2-than-apache-spark/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-15",
+   "summary": "On a 3 TB benchmark derived from TPC-H, Amazon EMR 8.2.0 runs Apache Spark 4.1.3 workloads 3.4 times faster than open source Apache Spark 4.1.3, at one-fifth the cost, and 1.28 times faster than Amazon EMR 8.1.0. This post presents the benchmark results, the cost comparison, and how to run the benchmark yourself.",
+   "tags": [
+    "aws",
+    "spark"
+   ],
+   "score": 5.1
+  },
+  {
+   "title": "Inside the Amazon OpenSearch Service optimized engine",
+   "link": "https://aws.amazon.com/blogs/big-data/inside-the-amazon-opensearch-service-optimized-engine/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-17",
+   "summary": "In July 2026, Amazon OpenSearch Service introduced the optimized engine, a columnar way to store and query logs. This post follows one log line through it: how the engine keeps data in Parquet and Lucene, how indexing and querying work, and how the same Parquet data serves hot nodes, warm nodes, and an Apache Iceberg…",
+   "tags": [
+    "aws",
+    "lakehouse"
+   ],
+   "score": 4.8
+  },
+  {
+   "title": "[From the Archives] Data Engineering After AI",
+   "link": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
+   "source": "Data Engineering Weekly",
+   "kind": "voice",
+   "published": "2026-12-21",
+   "summary": "Moving Data Was Never the Point. Meaning It Is.",
+   "tags": [],
+   "score": 4.7
+  },
+  {
+   "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+   "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-19",
+   "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.5
+  },
+  {
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "link": "https://latent.space/p/databricks-unity-ontology/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-18",
+   "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.4
+  },
+  {
+   "title": "Using Lakebase to make Lakebase more reliable",
+   "link": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-18",
+   "summary": "Increasingly, code is written by factories of agents that run autonomously. When...",
+   "tags": [
+    "agents"
+   ],
+   "score": 3.4
+  },
+  {
+   "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+   "link": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-18",
+   "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
+   "tags": [
+    "agents"
+   ],
+   "score": 3.4
+  },
+  {
+   "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+   "link": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-17",
+   "summary": "In Lakebase Postgres, high availability starts in storage. Every commit is written...",
+   "tags": [
+    "postgres"
+   ],
+   "score": 3.3
+  },
+  {
+   "title": "Isolating, observing and controlling AI agents",
+   "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+   "source": "Netflix Tech Blog",
+   "kind": "platform",
+   "published": "2026-12-15",
+   "summary": "",
+   "tags": [
+    "agents"
+   ],
+   "score": 3.1
+  },
+  {
+   "title": "Generative Recommendation at Netflix with Semantic IDs",
+   "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+   "source": "Netflix Tech Blog",
+   "kind": "platform",
+   "published": "2026-12-19",
+   "summary": "",
+   "tags": [],
+   "score": 1.5
+  }
+ ],
+ "failures": [
+  "Seattle Data Guy (Ben Rogojan): HTTP 403",
+  "Joe Reis: HTTP 403",
+  "Chad Sanderson (Data Products): HTTP 403",
+  "Benn Stancil: HTTP 403"
+ ]
+}
