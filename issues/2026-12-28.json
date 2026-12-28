@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-28",
+ "days": 7,
+ "items": [
+  {
+   "title": "PostgreSQL pg_statviz 1.3: lock wait analysis for PostgreSQL 19, in time for the holidays",
+   "link": "https://www.postgresql.org/about/news/pg_statviz-13-lock-wait-analysis-for-postgresql-19-in-time-for-the-holidays-3497/",
+   "source": "PostgreSQL",
+   "kind": "release",
+   "published": "2026-12-23",
+   "summary": "The holidays are almost here, and I'm excited to announce release 1.3 of pg_statviz as a small gift for everyone who looks after PostgreSQL servers. pg_statviz is a lightweight extension that keeps snapshots of PostgreSQL's cumulative statistics inside your database. A companion Python utility turns those snapshots…",
+   "tags": [
+    "postgres",
+    "python",
+    "sql"
+   ],
+   "score": 9.7
+  },
+  {
+   "title": "OpenAI Agents SDK v0.30.0",
+   "link": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+   "source": "OpenAI Agents SDK",
+   "kind": "release",
+   "published": "2026-12-24",
+   "summary": "0.30.0 (2026-12-24) Features configure the input format for initial guardrails (#6951) (f16f532) Bug Fixes allow input before a pending handoff on resume (#6957) (c5b16f3) allow RunState.add_input before a pending handoff (#6962) (f8bbbe9) avoid repeated output scans when restoring legacy RunState checkpoints (#6917)…",
+   "tags": [
+    "agents",
+    "python",
+    "mcp",
+    "contracts",
+    "ci/cd",
+    "pipelines"
+   ],
+   "score": 8.8
+  },
+  {
+   "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
+   "link": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-23",
+   "summary": "AWS Glue Data Catalog now captures data lineage from source tables through transformation jobs to the Amazon SageMaker AI models built on them. You can trace a model back to its training data, run impact analysis before a schema change, query lineage with SQL in Amazon Athena, and explore it with AI agents in AWS…",
+   "tags": [
+    "aws",
+    "sql",
+    "agents"
+   ],
+   "score": 8.2
+  },
+  {
+   "title": "Apache Airflow providers-snowflake/6.22.1",
+   "link": "https://github.com/apache/airflow/releases/tag/providers-snowflake%2F6.22.1",
+   "source": "Apache Airflow",
+   "kind": "release",
+   "published": "2026-12-24",
+   "summary": "Release 2026-12-20 of providers",
+   "tags": [
+    "airflow",
+    "snowflake"
+   ],
+   "score": 7.8
+  },
+  {
+   "title": "Endings and Beginnings",
+   "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-27",
+   "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help…",
+   "tags": [
+    "python",
+    "agents"
+   ],
+   "score": 7.6
+  },
+  {
+   "title": "Apache Airflow providers-openai/3.0.1",
+   "link": "https://github.com/apache/airflow/releases/tag/providers-openai%2F3.0.1",
+   "source": "Apache Airflow",
+   "kind": "release",
+   "published": "2026-12-24",
+   "summary": "Release 2026-12-20 of providers",
+   "tags": [
+    "airflow",
+    "agents"
+   ],
+   "score": 6.8
+  },
+  {
+   "title": "PostgreSQL Pgpool-II 4.8.0 released.",
+   "link": "https://www.postgresql.org/about/news/pgpool-ii-480-released-3503/",
+   "source": "PostgreSQL",
+   "kind": "release",
+   "published": "2026-12-23",
+   "summary": "Pgpool Global Development Group is pleased to announce the availability of Pgpool-II 4.8.0. This is the first stable release of Pgpool-II 4.8.x. Pgpool-II is a tool to add useful features to PostgreSQL, including: connection pooling load balancing automatic fail over and more. For more information, please see the…",
+   "tags": [
+    "postgres",
+    "sql"
+   ],
+   "score": 6.7
+  },
+  {
+   "title": "Evalmaxxing: Get the Right Answer for Less",
+   "link": "https://motherduck.com/blog/evalmaxxing-get-the-right-answer-for-less",
+   "source": "MotherDuck",
+   "kind": "platform",
+   "published": "2026-12-23",
+   "summary": "Get the right answer from your data agents without overpaying for it: what to optimize for, which levers to pull, and how to start building your own evals.",
+   "tags": [
+    "lakehouse",
+    "agents",
+    "evals"
+   ],
+   "score": 6.7
+  },
+  {
+   "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-22",
+   "summary": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain). With direct streaming ingestion, your applications, devices, and services…",
+   "tags": [
+    "aws",
+    "spark",
+    "streaming",
+    "lakehouse"
+   ],
+   "score": 6.6
+  },
+  {
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-22",
+   "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video…",
+   "tags": [
+    "sql",
+    "lakehouse"
+   ],
+   "score": 6.6
+  },
+  {
+   "title": "dbt Charts: Analytics built for AI agents",
+   "link": "https://www.getdbt.com/blog/dbt-charts-analytics-built-for-ai-agents",
+   "source": "dbt blog",
+   "kind": "platform",
+   "published": "2026-12-22",
+   "summary": "Self-service analytics without the mess: dbt Charts turns AI-generated dashboards into reviewed, tested, versioned code.",
+   "tags": [
+    "dbt",
+    "agents"
+   ],
+   "score": 6.1
+  },
+  {
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-27",
+   "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of…",
+   "tags": [
+    "agents",
+    "career"
+   ],
+   "score": 5.6
+  },
+  {
+   "title": "Claude Code v2.1.354",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "source": "Claude Code",
+   "kind": "release",
+   "published": "2026-12-21",
+   "summary": "What's changed Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved…",
+   "tags": [
+    "agents",
+    "aws"
+   ],
+   "score": 5.5
+  },
+  {
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-25",
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines, which turns JSON…",
+   "tags": [
+    "agents",
+    "ci/cd"
+   ],
+   "score": 5.4
+  },
+  {
+   "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-23",
+   "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financial services, healthcare, and the public sector, can now use these…",
+   "tags": [
+    "aws",
+    "agents"
+   ],
+   "score": 5.2
+  },
+  {
+   "title": "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
+   "link": "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-23",
+   "summary": "Amazon Redshift now publishes metadata to the AWS Glue Data Catalog when you turn on auto-discovery, and AWS Context uses it so your agents can find your Amazon Redshift assets and learn what each one means, with no crawlers and no per-warehouse metadata queries.",
+   "tags": [
+    "aws",
+    "agents"
+   ],
+   "score": 5.2
+  },
+  {
+   "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-22",
+   "summary": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system using the tools…",
+   "tags": [
+    "aws",
+    "agents"
+   ],
+   "score": 5.1
+  },
+  {
+   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+   "source": "AWS What's New",
+   "kind": "platform",
+   "published": "2026-12-21",
+   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers. Claude Opus…",
+   "tags": [
+    "aws",
+    "agents"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "2026 Year in Review",
+   "link": "https://eugeneyan.com/writing/2026-review",
+   "source": "Eugene Yan",
+   "kind": "ai",
+   "published": "2026-12-26",
+   "summary": "Our first child, a new job at Anthropic, no more braces, and a bigger apartment.",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.5
+  },
+  {
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "link": "https://latent.space/p/goodfire-2/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-26",
+   "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.5
+  },
+  {
+   "title": "Humans in the Loop",
+   "link": "https://www.confessionsofadataguy.com/humans-in-the-loop/",
+   "source": "Daniel Beach (Confessions of a Data Guy)",
+   "kind": "voice",
+   "published": "2026-12-24",
+   "summary": "Don’t you just want to run far from the maddening crowd? We software developers are to be most pitied most of all. Living for decades in our high towered castles looking down upon the sniveling masses fighting over scrapes at the bottom of the barrel. Paid well, treated well, turning up our noses at parties […] The…",
+   "tags": [],
+   "score": 4.3
+  },
+  {
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "link": "https://latent.space/p/ainews-agent-oversight/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-24",
+   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.3
+  },
+  {
+   "title": "[From the Archives] Thinking Like a Data Engineer",
+   "link": "https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a",
+   "source": "Data Engineering Weekly",
+   "kind": "voice",
+   "published": "2026-12-23",
+   "summary": "A Journey Beyond Code — Toward Systems, Curiosity, and Confidence",
+   "tags": [],
+   "score": 4.2
+  },
+  {
+   "title": "Geospatial Data Engineering at Scale | Jhonatan Garrido-Lecca",
+   "link": "https://www.confessionsofadataguy.com/geospatial-data-engineering-at-scale-jhonatan-garrido-lecca/",
+   "source": "Daniel Beach (Confessions of a Data Guy)",
+   "kind": "voice",
+   "published": "2026-12-23",
+   "summary": "The post Geospatial Data Engineering at Scale | Jhonatan Garrido-Lecca appeared first on Confessions of a Data Guy.",
+   "tags": [],
+   "score": 4.2
+  },
+  {
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "link": "https://latent.space/p/openai-agentic-modes/",
+   "source": "Latent Space",
+   "kind": "ai",
+   "published": "2026-12-23",
+   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "tags": [
+    "agents"
+   ],
+   "score": 4.2
+  },
+  {
+   "title": "Claude Code v2.1.358",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "source": "Claude Code",
+   "kind": "release",
+   "published": "2026-12-24",
+   "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing",
+   "tags": [
+    "agents"
+   ],
+   "score": 3.8
+  },
+  {
+   "title": "Monitor Amazon MWAA database health using Amazon CloudWatch",
+   "link": "https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-28",
+   "summary": "Learn how to deploy an Amazon CloudWatch dashboard and alarms that give you early visibility into the health of your Amazon MWAA metadata database, so you can catch connection spikes and memory pressure before they cascade into environment outages.",
+   "tags": [
+    "aws"
+   ],
+   "score": 3.7
+  },
+  {
+   "title": "langgraph==1.3.6",
+   "link": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+   "source": "LangGraph",
+   "kind": "release",
+   "published": "2026-12-22",
+   "summary": "Changes since 1.3.5 release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) feat(langgraph): let TranscriptChannel give each entry its search text (#10282) fix(langgraph): keep a thread's messages when its channel changes to or from TranscriptChannel (#10221)",
+   "tags": [
+    "agents"
+   ],
+   "score": 3.6
+  },
+  {
+   "title": "Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan",
+   "link": "https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/",
+   "source": "AWS Big Data Blog",
+   "kind": "platform",
+   "published": "2026-12-23",
+   "summary": "Business context for the AWS Glue Data Catalog is now generally available. This post shows how to add a glossary term, business description, metadata form, and reference link to a table, grant Atlan access through a cross-account IAM role, and review the imported context in Atlan as changes sync in both directions.",
+   "tags": [
+    "aws"
+   ],
+   "score": 3.2
+  },
+  {
+   "title": "Building a Real-Time Ads Entity Graph",
+   "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+   "source": "Netflix Tech Blog",
+   "kind": "platform",
+   "published": "2026-12-21",
+   "summary": "",
+   "tags": [
+    "streaming"
+   ],
+   "score": 2.0
+  },
+  {
+   "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+   "link": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+   "source": "Netflix Tech Blog",
+   "kind": "platform",
+   "published": "2026-12-28",
+   "summary": "",
+   "tags": [],
+   "score": 1.7
+  },
+  {
+   "title": "Mind the gap between rocket ships and reality",
+   "link": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-23",
+   "summary": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens...",
+   "tags": [],
+   "score": 1.2
+  },
+  {
+   "title": "Insights Powered by Diagnostics",
+   "link": "https://www.databricks.com/blog/insights-powered-diagnostics",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-21",
+   "summary": "Microhuman.ai is working to make better use of diagnostic information already generated...",
+   "tags": [],
+   "score": 1.0
+  },
+  {
+   "title": "AI for insurance underwriting, built on your own data",
+   "link": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+   "source": "Databricks blog",
+   "kind": "platform",
+   "published": "2026-12-21",
+   "summary": "It's renewal planning week. The head of underwriting needs a straight answer: which...",
+   "tags": [],
+   "score": 1.0
+  }
+ ],
+ "failures": [
+  "Seattle Data Guy (Ben Rogojan): HTTP 403",
+  "Joe Reis: HTTP 403",
+  "Chad Sanderson (Data Products): HTTP 403",
+  "Benn Stancil: HTTP 403"
+ ]
+}
